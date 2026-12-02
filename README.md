@@ -1,6 +1,6 @@
 # instagram-reel-reader
 
-Claude Code için Türkçe skill. Ne zaman ve nasıl çalıştığı `SKILL.md` içinde.
+Claude Code için instagam gibi yerlerde gördüğünüz yorum atın şu skilli vericem diyenlere inat yapılmış bir skilldir sadece o videoyu atin ve claudeye bu videodaki skilli bul ve kur demeniz yeterli . Ne zaman ve nasıl çalıştığı `SKILL.md` içinde.
 
 ## Kurulum
 
